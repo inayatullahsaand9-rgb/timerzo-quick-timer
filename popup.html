@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Timerzo</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<header>
+  <img src="icons/icon32.png" width="22" height="22" alt="">
+  <span class="brand">Timer<b>z</b>o</span>
+  <span class="tag">Quick Timer</span>
+</header>
+
+<main>
+  <div class="clock" id="clock" aria-live="polite">05:00</div>
+  <div class="bar"><i id="bar"></i></div>
+  <p class="state" id="state">Pick a time to start</p>
+
+  <div class="presets" id="presets">
+    <button data-m="1">1 min</button>
+    <button data-m="5">5 min</button>
+    <button data-m="10">10 min</button>
+    <button data-m="15">15 min</button>
+    <button data-m="25">25 min</button>
+    <button data-m="30">30 min</button>
+    <button data-m="45">45 min</button>
+    <button data-m="60">1 hour</button>
+  </div>
+
+  <form class="custom" id="custom">
+    <label for="mins">Custom</label>
+    <input id="mins" type="number" min="1" max="1440" step="1" placeholder="Minutes" required>
+    <button type="submit" class="go">Start</button>
+  </form>
+
+  <div class="ctrl">
+    <button id="pauseBtn" class="ghost" hidden>Pause</button>
+    <button id="resumeBtn" class="ghost" hidden>Resume</button>
+    <button id="stopBtn" class="ghost" hidden>Stop</button>
+  </div>
+</main>
+
+<footer>
+  <a href="https://timerzo.net/" target="_blank" rel="noopener">Full screen timers, stopwatch and countdowns at timerzo.net</a>
+</footer>
+<script src="popup.js"></script>
+</body>
+</html>
